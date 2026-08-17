@@ -201,4 +201,3 @@ If you use this dataset, please cite the original Banking77 paper and the TEXTOI
 
 - [PolyAI Banking77](https://huggingface.co/datasets/banking77) for the original English dataset.
 - [TEXTOIR](https://github.com/thuiar/TEXTOIR) for the train/dev/test split methodology followed here.
-- DeepSeek for the LLM API used in the initial machine-translation pass.
