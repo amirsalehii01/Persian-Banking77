@@ -149,7 +149,7 @@ The 77 intent labels are kept in their original English form (`intent` field) fo
 
 Persian translations were produced in two phases:
 
-1. **Machine translation (current phase).** Every English utterance was translated to Persian via the DeepSeek LLM API (chat completion endpoint), with each request conditioned on the utterance's ground-truth intent label to keep translations consistent with the correct banking meaning for short or ambiguous queries. The translation script used is included in [`scripts/translate_banking77.py`](scripts/translate_banking77.py).
+1. **Machine translation (current phase).** Every English utterance was translated to Persian via the DeepSeek LLM API (chat completion endpoint), with each request conditioned on the utterance's ground-truth intent label to keep translations consistent with the correct banking meaning for short or ambiguous queries. 
 2. **Human review and refinement (in progress).** Machine-translated samples and their intent assignments are being manually reviewed and corrected for fluency, naturalness, and semantic fidelity to the original English/intent. This repository will be updated as the review pass progresses; see [Status](#status) below.
 
 ## Status
