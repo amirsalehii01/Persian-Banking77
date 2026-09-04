@@ -6,7 +6,7 @@
 [![Task](https://img.shields.io/badge/Task-Intent%20Detection-orange.svg)](#about-banking77)
 [![Language](https://img.shields.io/badge/Language-Persian%20(fa)-green.svg)](#data-format)
 
-A Persian (Farsi) translation of the [Banking77](https://huggingface.co/datasets/banking77) dataset — a fine-grained intent-classification dataset for the banking/fintech customer-support domain, containing 77 intents.
+A Persian (Farsi) translation of the [Banking77](https://huggingface.co/datasets/PolyAI/banking77) dataset — a fine-grained intent-classification dataset for the banking/fintech customer-support domain, containing **77 intents** across **13,083 samples**.
 
 > 🌐 **Hugging Face Dataset:** [salioneme/persian-banking77](https://huggingface.co/datasets/salioneme/persian-banking77)  
 > You can preview, explore, and load the dataset directly into Python using the Hugging Face `datasets` library.
