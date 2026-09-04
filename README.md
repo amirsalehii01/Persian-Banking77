@@ -1,6 +1,15 @@
 # Persian Banking77 (Banking77-fa)
 
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-salioneme%2Fpersian--banking77-ffcc00.svg)](https://huggingface.co/datasets/salioneme/persian-banking77)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Task](https://img.shields.io/badge/Task-Intent%20Detection-orange.svg)](#about-banking77)
+[![Language](https://img.shields.io/badge/Language-Persian%20(fa)-green.svg)](#data-format)
+
 A Persian (Farsi) translation of the [Banking77](https://huggingface.co/datasets/banking77) dataset — a fine-grained intent-classification dataset for the banking/fintech customer-support domain, containing 77 intents.
+
+> 🌐 **Hugging Face Dataset:** [salioneme/persian-banking77](https://huggingface.co/datasets/salioneme/persian-banking77)  
+> You can preview, explore, and load the dataset directly into Python using the Hugging Face `datasets` library.
 
 This repository provides Persian translations of the original English utterances, produced via machine translation (DeepSeek LLM API) as a first pass, intended for human review and refinement in a subsequent phase.
 
@@ -31,8 +40,6 @@ We follow the original train / validation (dev) / test splits used by [**TEXTOIR
 ├── train_fa.json        # Persian translation of train split
 ├── dev_fa.json           # Persian translation of dev split
 ├── test_fa.json           # Persian translation of test split
-├── scripts/
-│   └── translate_banking77.py   # DeepSeek API translation script
 └── README.md
 ```
 
